@@ -251,3 +251,7 @@ Lütfen açık ve öğretici olun — sınıf içinde öğretmenlerin rahatlıkl
 
 
 
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
