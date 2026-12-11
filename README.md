@@ -248,10 +248,14 @@ Lütfen açık ve öğretici olun — sınıf içinde öğretmenlerin rahatlıkl
 
 ---
 
-
-
-
+<!-- ARAT-DYNAMICS-BRAND -->
+<p align="center">
+  <a href="https://github.com/ARAT-DYNAMICS">
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-EDUCATION%20%26%20RESEARCH-059669?style=for-the-badge" alt="Education & Research" />
+  </a>
+</p>
 
 <p align="center">
-  <sub>Design by <strong>Arat Dynamics</strong></sub>
+  <sub>Designed &amp; engineered by <strong><a href="https://github.com/ARAT-DYNAMICS">Arat Dynamics</a></strong> · Bahattin Yunus ÇETİN</sub>
 </p>
+<!-- /ARAT-DYNAMICS-BRAND -->
